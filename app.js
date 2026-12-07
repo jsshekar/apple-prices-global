@@ -176,8 +176,7 @@ function renderFoot(p) {
     '<li><b>Landed in India:</b> under ' + D.meta.customs.source + ', adults get ₹75,000 duty-free plus one new laptop. Duty is 35% on the value above that. <a href="' + D.meta.customs.url + '" target="_blank" rel="noopener">Read the rules</a>.</li>' +
     '<li><b>Exchange rates</b> come from <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">ExchangeRate-API</a> (open.er-api.com) each time the page loads. If that fails, it uses saved rates from ' + new Date(D.meta.fallbackFx.asOf).toLocaleString() + '. Your card or forex provider will add its own markup.</li>' +
     '<li><b>Warranty:</b> iPhone warranty is international, but check that the model supports Indian bands. Japan iPhones play a camera shutter sound.</li>' +
-    '</ul><div>Apple store pages for this product:</div><div class="srcs">' + srcs + '</div>' +
-    '<div style="color:var(--faint)">Built for Jay by Jarvis · data in <code>data.json</code> · not affiliated with Apple.</div>';
+    '</ul><div>Apple store pages for this product:</div><div class="srcs">' + srcs + '</div>';
 }
 function render() {
   const list = D.products.filter(x => x.cat === S.cat);
