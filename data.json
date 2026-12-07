@@ -1,0 +1,1195 @@
+{
+ "meta": {
+  "title": "Apple, priced worldwide",
+  "lastChecked": "2026-12-07",
+  "lastCheckedLabel": "7 Dec 2026",
+  "note": "Prices are Apple's official online store list prices (Apple.com) for each country, collected 7 Dec 2026. Tax rates and tourist-refund percentages are estimates for comparison; check at the counter.",
+  "fxApi": "https://open.er-api.com/v6/latest/USD",
+  "fallbackFx": {
+   "asOf": "Mon, 07 Dec 2026 00:02:31 +0000",
+   "rates": {
+    "USD": 1,
+    "INR": 93.155299,
+    "CAD": 1.423113,
+    "GBP": 0.770316,
+    "AED": 3.6725,
+    "SGD": 1.295633,
+    "HKD": 7.833361,
+    "JPY": 160.72343,
+    "THB": 33.994279,
+    "MYR": 4.187822,
+    "AUD": 1.519025,
+    "VND": 26063.174101
+   }
+  },
+  "customs": {
+   "allowanceINR": 75000,
+   "dutyRate": 0.35,
+   "laptopExempt": true,
+   "source": "Baggage Rules 2026 (Notification 14/2026-Customs (N.T.), in force 2 Feb 2026)",
+   "url": "https://mumbaicustomszone3.gov.in/Content/images/pdf/baggage-rules-2026.pdf"
+  },
+  "pageUrls": {
+   "iphone18pro": "shop/buy-iphone/iphone-18-pro",
+   "duo": "shop/buy-iphone/iphone-duo",
+   "neo": "shop/buy-mac/macbook-neo",
+   "mba": "shop/buy-mac/macbook-air",
+   "mbp": "shop/buy-mac/macbook-pro",
+   "mbpx": "shop/buy-mac/macbook-pro-proled-xdr",
+   "watch": "shop/buy-watch/apple-watch",
+   "se": "shop/buy-watch/apple-watch-se",
+   "ultra": "shop/buy-watch/apple-watch-ultra",
+   "ap5": "shop/buy-airpods/airpods-5",
+   "ap5wcc": "shop/buy-airpods/airpods-5",
+   "pro3": "shop/buy-airpods/airpods-pro-3",
+   "max2": "shop/buy-airpods/airpods-max-2",
+   "tv": "shop/buy-tv/apple-tv-4k"
+  }
+ },
+ "categories": [
+  {
+   "id": "iphone",
+   "label": "iPhone",
+   "icon": "📱"
+  },
+  {
+   "id": "mac",
+   "label": "Mac",
+   "icon": "💻"
+  },
+  {
+   "id": "watch",
+   "label": "Watch",
+   "icon": "⌚"
+  },
+  {
+   "id": "airpods",
+   "label": "AirPods",
+   "icon": "🎧"
+  },
+  {
+   "id": "tv",
+   "label": "TV",
+   "icon": "📺"
+  }
+ ],
+ "countries": {
+  "IN": {
+   "name": "India",
+   "flag": "🇮🇳",
+   "cur": "INR",
+   "store": "https://www.apple.com/in/",
+   "tax": {
+    "name": "GST",
+    "rate": 0.18,
+    "inclusive": true
+   },
+   "refund": null,
+   "refundNote": "Home market: GST 18% is built into the sticker. Nothing to claim back."
+  },
+  "US": {
+   "name": "USA",
+   "flag": "🇺🇸",
+   "cur": "USD",
+   "store": "https://www.apple.com/",
+   "tax": {
+    "name": "Sales tax",
+    "inclusive": false,
+    "regionLabel": "State / city",
+    "defaultRegion": "NY-NYC",
+    "regions": [
+     {
+      "id": "DE",
+      "label": "Delaware",
+      "rate": 0
+     },
+     {
+      "id": "OR",
+      "label": "Oregon",
+      "rate": 0
+     },
+     {
+      "id": "NH",
+      "label": "New Hampshire",
+      "rate": 0
+     },
+     {
+      "id": "MT",
+      "label": "Montana",
+      "rate": 0
+     },
+     {
+      "id": "NJ",
+      "label": "New Jersey",
+      "rate": 0.06625
+     },
+     {
+      "id": "FL",
+      "label": "Florida (Orlando)",
+      "rate": 0.065
+     },
+     {
+      "id": "NY-NYC",
+      "label": "New York City",
+      "rate": 0.08875
+     },
+     {
+      "id": "TX",
+      "label": "Texas (Houston/Dallas)",
+      "rate": 0.0825
+     },
+     {
+      "id": "CA-SF",
+      "label": "California (San Francisco)",
+      "rate": 0.08625
+     },
+     {
+      "id": "CA-LA",
+      "label": "California (Los Angeles)",
+      "rate": 0.0975
+     },
+     {
+      "id": "WA",
+      "label": "Washington (Seattle)",
+      "rate": 0.1035
+     },
+     {
+      "id": "IL",
+      "label": "Illinois (Chicago)",
+      "rate": 0.1025
+     },
+     {
+      "id": "NV",
+      "label": "Nevada (Las Vegas)",
+      "rate": 0.08375
+     }
+    ]
+   },
+   "refund": null,
+   "refundNote": "Sticker excludes sales tax, which is added at checkout. No national tourist refund. Tax-free states: Delaware, Oregon, New Hampshire, Montana."
+  },
+  "CA": {
+   "name": "Canada",
+   "flag": "🇨🇦",
+   "cur": "CAD",
+   "store": "https://www.apple.com/ca/",
+   "tax": {
+    "name": "GST/HST/PST",
+    "inclusive": false,
+    "regionLabel": "Province",
+    "defaultRegion": "ON",
+    "regions": [
+     {
+      "id": "AB",
+      "label": "Alberta (5% GST)",
+      "rate": 0.05
+     },
+     {
+      "id": "ON",
+      "label": "Ontario (13% HST)",
+      "rate": 0.13
+     },
+     {
+      "id": "BC",
+      "label": "British Columbia (12%)",
+      "rate": 0.12
+     },
+     {
+      "id": "QC",
+      "label": "Québec (14.975%)",
+      "rate": 0.14975
+     },
+     {
+      "id": "MB",
+      "label": "Manitoba (12%)",
+      "rate": 0.12
+     },
+     {
+      "id": "SK",
+      "label": "Saskatchewan (11%)",
+      "rate": 0.11
+     },
+     {
+      "id": "NS",
+      "label": "Nova Scotia (14% HST)",
+      "rate": 0.14
+     },
+     {
+      "id": "NB",
+      "label": "New Brunswick (15% HST)",
+      "rate": 0.15
+     }
+    ]
+   },
+   "refund": null,
+   "refundNote": "Sticker excludes tax. Canada ended its visitor GST/HST rebate in 2007."
+  },
+  "UK": {
+   "name": "UK",
+   "flag": "🇬🇧",
+   "cur": "GBP",
+   "store": "https://www.apple.com/uk/",
+   "tax": {
+    "name": "VAT",
+    "rate": 0.2,
+    "inclusive": true
+   },
+   "refund": null,
+   "refundNote": "VAT 20% included. The UK scrapped tourist VAT refunds in 2021."
+  },
+  "AE": {
+   "name": "UAE",
+   "flag": "🇦🇪",
+   "cur": "AED",
+   "store": "https://www.apple.com/ae/",
+   "tax": {
+    "name": "VAT",
+    "rate": 0.05,
+    "inclusive": true
+   },
+   "refund": {
+    "pctOfPrice": 0.0414,
+    "fee": 4.8,
+    "min": 250,
+    "label": "Planet tax-free: 87% of VAT back, minus AED 4.80 per receipt (min AED 250)"
+   },
+   "refundNote": "VAT 5% included. Tourists claim at Planet kiosks at departure (87% of VAT, AED 4.80 fee)."
+  },
+  "SG": {
+   "name": "Singapore",
+   "flag": "🇸🇬",
+   "cur": "SGD",
+   "store": "https://www.apple.com/sg/",
+   "tax": {
+    "name": "GST",
+    "rate": 0.09,
+    "inclusive": true
+   },
+   "refund": {
+    "pctOfPrice": 0.065,
+    "fee": 0,
+    "min": 100,
+    "label": "eTRS: about 6.5% net after agency fee (min S$100)"
+   },
+   "refundNote": "GST 9% included. Tourist Refund Scheme (eTRS) at Changi; the agency fee means you net about 6.5%."
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "flag": "🇭🇰",
+   "cur": "HKD",
+   "store": "https://www.apple.com/hk/",
+   "tax": {
+    "name": "No sales tax",
+    "rate": 0,
+    "inclusive": true
+   },
+   "refund": null,
+   "refundNote": "No sales tax or VAT. The sticker is the final price."
+  },
+  "JP": {
+   "name": "Japan",
+   "flag": "🇯🇵",
+   "cur": "JPY",
+   "store": "https://www.apple.com/jp/",
+   "tax": {
+    "name": "Consumption tax",
+    "rate": 0.1,
+    "inclusive": true
+   },
+   "refund": {
+    "pctOfPrice": 0.0909,
+    "fee": 0,
+    "min": 5000,
+    "label": "Tax-free for tourists: full 10% back (refund at departure since Nov 2026, min ¥5,000)"
+   },
+   "refundNote": "10% consumption tax included. Tourists get it back; since 1 Nov 2026 it's paid then refunded at departure. Show your passport."
+  },
+  "TH": {
+   "name": "Thailand",
+   "flag": "🇹🇭",
+   "cur": "THB",
+   "store": "https://www.apple.com/th/",
+   "tax": {
+    "name": "VAT",
+    "rate": 0.07,
+    "inclusive": true
+   },
+   "refund": {
+    "pctOfPrice": 0.055,
+    "fee": 0,
+    "min": 2000,
+    "label": "VAT Refund for Tourists: about 5.5% net after fees (min ฿2,000 per store per day)"
+   },
+   "refundNote": "VAT 7% included. Tourists claim at the airport (net about 5.5% after fees)."
+  },
+  "MY": {
+   "name": "Malaysia",
+   "flag": "🇲🇾",
+   "cur": "MYR",
+   "store": "https://www.apple.com/my/",
+   "tax": {
+    "name": "Sales tax (SST)",
+    "rate": 0.05,
+    "inclusive": true,
+    "byCategory": {
+     "watch": 0.1,
+     "airpods": 0.1,
+     "tv": 0.1
+    },
+    "estimate": true
+   },
+   "refund": null,
+   "refundNote": "SST is charged upstream and built into the sticker: 5% on phones and laptops, 10% assumed for other gadgets, so the pre-tax figure is an estimate. No tourist refund since 2018."
+  },
+  "AU": {
+   "name": "Australia",
+   "flag": "🇦🇺",
+   "cur": "AUD",
+   "store": "https://www.apple.com/au/",
+   "tax": {
+    "name": "GST",
+    "rate": 0.1,
+    "inclusive": true
+   },
+   "refund": {
+    "pctOfPrice": 0.0909,
+    "fee": 0,
+    "min": 300,
+    "label": "Tourist Refund Scheme: the full 10% GST back (min A$300 per store)"
+   },
+   "refundNote": "GST 10% included. TRS gives the full GST back at the airport. Claim on the TRS app, carry the item in your hand luggage."
+  },
+  "VN": {
+   "name": "Vietnam",
+   "flag": "🇻🇳",
+   "cur": "VND",
+   "store": "https://www.apple.com/vn/",
+   "tax": {
+    "name": "VAT",
+    "rate": 0.1,
+    "inclusive": true
+   },
+   "refund": {
+    "pctOfPrice": 0.0773,
+    "fee": 0,
+    "min": 2000000,
+    "label": "VAT refund: 85% of VAT back (min ₫2,000,000)"
+   },
+   "refundNote": "VAT 10% included. Tourists get 85% of the VAT back at the airport; the bank keeps 15%."
+  }
+ },
+ "order": [
+  "IN",
+  "US",
+  "CA",
+  "UK",
+  "AE",
+  "SG",
+  "HK",
+  "JP",
+  "TH",
+  "MY",
+  "AU",
+  "VN"
+ ],
+ "products": [
+  {
+   "id": "i18p-256GB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro",
+   "config": "256GB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 164900,
+    "US": 1199,
+    "CA": 1749,
+    "UK": 1199,
+    "AE": 5099,
+    "SG": 1899,
+    "HK": 10499,
+    "JP": 219800,
+    "TH": 48900,
+    "MY": 5499,
+    "AU": 2099,
+    "VN": 38999000
+   }
+  },
+  {
+   "id": "i18p-512GB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro",
+   "config": "512GB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 189900,
+    "US": 1399,
+    "CA": 2049,
+    "UK": 1399,
+    "AE": 5949,
+    "SG": 2199,
+    "HK": 12299,
+    "JP": 254800,
+    "TH": 56900,
+    "MY": 6499,
+    "AU": 2499,
+    "VN": 45499000
+   }
+  },
+  {
+   "id": "i18p-1TB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro",
+   "config": "1TB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 239900,
+    "US": 1799,
+    "CA": 2649,
+    "UK": 1799,
+    "AE": 7649,
+    "SG": 2799,
+    "HK": 15799,
+    "JP": 324800,
+    "TH": 72900,
+    "MY": 8499,
+    "AU": 3299,
+    "VN": 58499000
+   }
+  },
+  {
+   "id": "i18p-2TB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro",
+   "config": "2TB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 314900,
+    "US": 2399,
+    "CA": 3549,
+    "UK": 2399,
+    "AE": 10199,
+    "SG": 3699,
+    "HK": 20999,
+    "JP": 429800,
+    "TH": 96900,
+    "MY": 11499,
+    "AU": 4499,
+    "VN": 77999000
+   }
+  },
+  {
+   "id": "i18pm-256GB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro Max",
+   "config": "256GB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 179900,
+    "US": 1299,
+    "CA": 1899,
+    "UK": 1299,
+    "AE": 5499,
+    "SG": 2099,
+    "HK": 11499,
+    "JP": 239800,
+    "TH": 52900,
+    "MY": 5999,
+    "AU": 2299,
+    "VN": 41999000
+   }
+  },
+  {
+   "id": "i18pm-512GB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro Max",
+   "config": "512GB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 204900,
+    "US": 1499,
+    "CA": 2199,
+    "UK": 1499,
+    "AE": 6349,
+    "SG": 2399,
+    "HK": 13299,
+    "JP": 274800,
+    "TH": 60900,
+    "MY": 6999,
+    "AU": 2699,
+    "VN": 48499000
+   }
+  },
+  {
+   "id": "i18pm-1TB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro Max",
+   "config": "1TB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 254900,
+    "US": 1899,
+    "CA": 2799,
+    "UK": 1899,
+    "AE": 8049,
+    "SG": 2999,
+    "HK": 16799,
+    "JP": 344800,
+    "TH": 76900,
+    "MY": 8999,
+    "AU": 3499,
+    "VN": 61499000
+   }
+  },
+  {
+   "id": "i18pm-2TB",
+   "cat": "iphone",
+   "model": "iPhone 18 Pro Max",
+   "config": "2TB",
+   "src": "iphone18pro",
+   "prices": {
+    "IN": 329900,
+    "US": 2499,
+    "CA": 3699,
+    "UK": 2499,
+    "AE": 10599,
+    "SG": 3899,
+    "HK": 21999,
+    "JP": 449800,
+    "TH": 100900,
+    "MY": 11999,
+    "AU": 4699,
+    "VN": 80999000
+   }
+  },
+  {
+   "id": "duo-256GB",
+   "cat": "iphone",
+   "model": "iPhone Duo",
+   "config": "256GB",
+   "src": "duo",
+   "prices": {
+    "IN": 299900,
+    "US": 1999,
+    "CA": 2999,
+    "UK": 1999,
+    "AE": 8499,
+    "SG": 3099,
+    "HK": 17499,
+    "JP": 364800,
+    "TH": 79900,
+    "MY": 9499,
+    "AU": 3499,
+    "VN": 64999000
+   }
+  },
+  {
+   "id": "duo-512GB",
+   "cat": "iphone",
+   "model": "iPhone Duo",
+   "config": "512GB",
+   "src": "duo",
+   "prices": {
+    "IN": 324900,
+    "US": 2199,
+    "CA": 3299,
+    "UK": 2199,
+    "AE": 9349,
+    "SG": 3399,
+    "HK": 19299,
+    "JP": 399800,
+    "TH": 87900,
+    "MY": 10499,
+    "AU": 3899,
+    "VN": 71499000
+   }
+  },
+  {
+   "id": "duo-1TB",
+   "cat": "iphone",
+   "model": "iPhone Duo",
+   "config": "1TB",
+   "src": "duo",
+   "prices": {
+    "IN": 374900,
+    "US": 2599,
+    "CA": 3899,
+    "UK": 2599,
+    "AE": 11049,
+    "SG": 3999,
+    "HK": 22799,
+    "JP": 469800,
+    "TH": 103900,
+    "MY": 12499,
+    "AU": 4699,
+    "VN": 84499000
+   }
+  },
+  {
+   "id": "duo-2TB",
+   "cat": "iphone",
+   "model": "iPhone Duo",
+   "config": "2TB",
+   "src": "duo",
+   "prices": {
+    "IN": 449900,
+    "US": 3199,
+    "CA": 4799,
+    "UK": 3199,
+    "AE": 13599,
+    "SG": 4899,
+    "HK": 27999,
+    "JP": 574800,
+    "TH": 127900,
+    "MY": 15499,
+    "AU": 5899,
+    "VN": 103999000
+   }
+  },
+  {
+   "id": "neo-256",
+   "cat": "mac",
+   "model": "MacBook Neo",
+   "config": "256GB · 6-core CPU / 5-core GPU",
+   "src": "neo",
+   "prices": {
+    "IN": 79900,
+    "US": 699,
+    "CA": 949,
+    "UK": 699,
+    "AE": 2999,
+    "SG": 999,
+    "HK": 5499,
+    "JP": 119800,
+    "TH": 24900,
+    "MY": 2999,
+    "AU": 1049,
+    "VN": 19499000
+   }
+  },
+  {
+   "id": "neo-512",
+   "cat": "mac",
+   "model": "MacBook Neo",
+   "config": "512GB · 6-core CPU / 5-core GPU",
+   "src": "neo",
+   "prices": {
+    "IN": 89900,
+    "US": 799,
+    "CA": 1149,
+    "UK": 799,
+    "AE": 3499,
+    "SG": 1149,
+    "HK": 6499,
+    "JP": 137800,
+    "TH": 27900,
+    "MY": 3399,
+    "AU": 1249,
+    "VN": 21999000
+   }
+  },
+  {
+   "id": "mba13-base",
+   "cat": "mac",
+   "model": "MacBook Air 13″",
+   "config": "M5 · 10C CPU / 8C GPU (base)",
+   "src": "mba",
+   "prices": {
+    "IN": 149900,
+    "US": 1299,
+    "CA": 1799,
+    "UK": 1299,
+    "AE": 5499,
+    "SG": 1899,
+    "HK": 10499,
+    "JP": 224800,
+    "TH": 44900,
+    "MY": 5499,
+    "AU": 2099,
+    "VN": 35999000
+   }
+  },
+  {
+   "id": "mba13-up",
+   "cat": "mac",
+   "model": "MacBook Air 13″",
+   "config": "M5 · 10C CPU / 10C GPU (step-up)",
+   "src": "mba",
+   "prices": {
+    "IN": 161900,
+    "US": 1399,
+    "CA": 1949,
+    "UK": 1399,
+    "AE": 5949,
+    "SG": 2049,
+    "HK": 11249,
+    "JP": 242800,
+    "TH": 48400,
+    "MY": 5949,
+    "AU": 2249,
+    "VN": 38749000
+   }
+  },
+  {
+   "id": "mba15-base",
+   "cat": "mac",
+   "model": "MacBook Air 15″",
+   "config": "M5 · 10C CPU / 10C GPU (base)",
+   "src": "mba",
+   "prices": {
+    "IN": 179900,
+    "US": 1499,
+    "CA": 2099,
+    "UK": 1499,
+    "AE": 6299,
+    "SG": 2199,
+    "HK": 11999,
+    "JP": 264800,
+    "TH": 54900,
+    "MY": 6299,
+    "AU": 2499,
+    "VN": 41999000
+   }
+  },
+  {
+   "id": "mbp14-m6",
+   "cat": "mac",
+   "model": "MacBook Pro 14″",
+   "config": "M6 · 12C CPU / 12C GPU (base)",
+   "src": "mbp",
+   "prices": {
+    "IN": 239900,
+    "US": 1999,
+    "CA": 2799,
+    "UK": 1999,
+    "AE": 8499,
+    "SG": 2699,
+    "HK": 15999,
+    "JP": 339800,
+    "TH": 69900,
+    "MY": 8299,
+    "AU": 3199,
+    "VN": 54999000
+   }
+  },
+  {
+   "id": "mbp14-m5pro",
+   "cat": "mac",
+   "model": "MacBook Pro 14″",
+   "config": "M5 Pro · 15C CPU / 16C GPU",
+   "src": "mbp",
+   "prices": {
+    "IN": 299900,
+    "US": 2499,
+    "CA": 3499,
+    "UK": 2499,
+    "AE": 10499,
+    "SG": 3499,
+    "HK": 19999,
+    "JP": 429800,
+    "TH": 87900,
+    "MY": 10299,
+    "AU": 3999,
+    "VN": 68999000
+   }
+  },
+  {
+   "id": "mbp16-m5pro",
+   "cat": "mac",
+   "model": "MacBook Pro 16″",
+   "config": "M5 Pro · 18C CPU / 20C GPU (base)",
+   "src": "mbp",
+   "prices": {
+    "IN": 359900,
+    "US": 2999,
+    "CA": 4199,
+    "UK": 2999,
+    "AE": 12499,
+    "SG": 3999,
+    "HK": 23999,
+    "JP": 519800,
+    "TH": 104900,
+    "MY": 12499,
+    "AU": 4799,
+    "VN": 81999000
+   }
+  },
+  {
+   "id": "mbp16-m5max",
+   "cat": "mac",
+   "model": "MacBook Pro 16″",
+   "config": "M5 Max · 18C CPU / 32C GPU",
+   "src": "mbp",
+   "prices": {
+    "IN": 539900,
+    "US": 4399,
+    "CA": 5999,
+    "UK": 4399,
+    "AE": 18999,
+    "SG": 5999,
+    "HK": 34999,
+    "JP": 749800,
+    "TH": 154900,
+    "MY": 18499,
+    "AU": 6999,
+    "VN": 119999000
+   }
+  },
+  {
+   "id": "mbpx14-m5pro",
+   "cat": "mac",
+   "model": "MacBook Pro PROLED XDR 14″",
+   "config": "M5 Pro · 15C CPU / 16C GPU (base)",
+   "src": "mbpx",
+   "prices": {
+    "IN": 349900,
+    "US": 2899,
+    "CA": 3999,
+    "UK": 2899,
+    "AE": 11999,
+    "SG": 3999,
+    "HK": 22999,
+    "JP": 499800,
+    "TH": 104900,
+    "MY": 11999,
+    "AU": 4599,
+    "VN": 79999000
+   }
+  },
+  {
+   "id": "mbpx16-m5pro",
+   "cat": "mac",
+   "model": "MacBook Pro PROLED XDR 16″",
+   "config": "M5 Pro · 18C CPU / 20C GPU (base)",
+   "src": "mbpx",
+   "prices": {
+    "IN": 409900,
+    "US": 3399,
+    "CA": 4799,
+    "UK": 3399,
+    "AE": 14499,
+    "SG": 4499,
+    "HK": 26999,
+    "JP": 599800,
+    "TH": 124900,
+    "MY": 14499,
+    "AU": 5499,
+    "VN": 92999000
+   }
+  },
+  {
+   "id": "s12-42mm-gps",
+   "cat": "watch",
+   "model": "Apple Watch Series 12",
+   "config": "Aluminium 42mm · GPS",
+   "src": "watch",
+   "prices": {
+    "IN": 56900,
+    "US": 399,
+    "CA": 549,
+    "UK": 369,
+    "AE": 1599,
+    "SG": 599,
+    "HK": 3199,
+    "JP": 71800,
+    "TH": 14900,
+    "MY": 1799,
+    "AU": 649,
+    "VN": 11499000
+   }
+  },
+  {
+   "id": "s12-42mm-gpscell",
+   "cat": "watch",
+   "model": "Apple Watch Series 12",
+   "config": "Aluminium 42mm · GPS + Cellular",
+   "src": "watch",
+   "prices": {
+    "IN": 68900,
+    "US": 499,
+    "CA": 679,
+    "UK": 469,
+    "AE": 1999,
+    "SG": 739,
+    "HK": 3999,
+    "JP": 89800,
+    "TH": 18900,
+    "MY": 2299,
+    "AU": 799,
+    "VN": 14499000
+   }
+  },
+  {
+   "id": "s12-46mm-gps",
+   "cat": "watch",
+   "model": "Apple Watch Series 12",
+   "config": "Aluminium 46mm · GPS",
+   "src": "watch",
+   "prices": {
+    "IN": 62900,
+    "US": 449,
+    "CA": 619,
+    "UK": 419,
+    "AE": 1799,
+    "SG": 669,
+    "HK": 3599,
+    "JP": 80800,
+    "TH": 16900,
+    "MY": 2049,
+    "AU": 739,
+    "VN": 12999000
+   }
+  },
+  {
+   "id": "s12-46mm-gpscell",
+   "cat": "watch",
+   "model": "Apple Watch Series 12",
+   "config": "Aluminium 46mm · GPS + Cellular",
+   "src": "watch",
+   "prices": {
+    "IN": 74900,
+    "US": 549,
+    "CA": 749,
+    "UK": 519,
+    "AE": 2199,
+    "SG": 809,
+    "HK": 4399,
+    "JP": 98800,
+    "TH": 20900,
+    "MY": 2549,
+    "AU": 889,
+    "VN": 15999000
+   }
+  },
+  {
+   "id": "s12-ti46",
+   "cat": "watch",
+   "model": "Apple Watch Series 12",
+   "config": "Titanium 46mm · GPS + Cellular",
+   "src": "watch",
+   "prices": {
+    "IN": 104900,
+    "US": 749,
+    "CA": 1069,
+    "UK": 699,
+    "AE": 2999,
+    "SG": 1119,
+    "HK": 6199,
+    "JP": 134800,
+    "TH": 27900,
+    "MY": 3549,
+    "AU": 1339,
+    "VN": 22499000
+   }
+  },
+  {
+   "id": "se3-40mm-gps",
+   "cat": "watch",
+   "model": "Apple Watch SE 3",
+   "config": "Aluminium 40mm · GPS",
+   "src": "se",
+   "prices": {
+    "IN": 29900,
+    "US": 249,
+    "CA": 329,
+    "UK": 219,
+    "AE": 999,
+    "SG": 349,
+    "HK": 1999,
+    "JP": 41800,
+    "TH": 8500,
+    "MY": 1049,
+    "AU": 399,
+    "VN": 6999000
+   }
+  },
+  {
+   "id": "se3-40mm-gpscell",
+   "cat": "watch",
+   "model": "Apple Watch SE 3",
+   "config": "Aluminium 40mm · GPS + Cellular",
+   "src": "se",
+   "prices": {
+    "IN": 35900,
+    "US": 299,
+    "CA": 399,
+    "UK": 289,
+    "AE": 1199,
+    "SG": 419,
+    "HK": 2399,
+    "JP": 50800,
+    "TH": 10500,
+    "MY": 1299,
+    "AU": 489,
+    "VN": 8499000
+   }
+  },
+  {
+   "id": "se3-44mm-gps",
+   "cat": "watch",
+   "model": "Apple Watch SE 3",
+   "config": "Aluminium 44mm · GPS",
+   "src": "se",
+   "prices": {
+    "IN": 33900,
+    "US": 279,
+    "CA": 369,
+    "UK": 249,
+    "AE": 1119,
+    "SG": 389,
+    "HK": 2199,
+    "JP": 46800,
+    "TH": 9500,
+    "MY": 1199,
+    "AU": 449,
+    "VN": 7849000
+   }
+  },
+  {
+   "id": "se3-44mm-gpscell",
+   "cat": "watch",
+   "model": "Apple Watch SE 3",
+   "config": "Aluminium 44mm · GPS + Cellular",
+   "src": "se",
+   "prices": {
+    "IN": 39900,
+    "US": 329,
+    "CA": 439,
+    "UK": 319,
+    "AE": 1319,
+    "SG": 459,
+    "HK": 2599,
+    "JP": 55800,
+    "TH": 11500,
+    "MY": 1449,
+    "AU": 539,
+    "VN": 9349000
+   }
+  },
+  {
+   "id": "u4",
+   "cat": "watch",
+   "model": "Apple Watch Ultra 4",
+   "config": "Titanium 49mm · GPS + Cellular",
+   "src": "ultra",
+   "prices": {
+    "IN": 109900,
+    "US": 799,
+    "CA": 1099,
+    "UK": 749,
+    "AE": 3199,
+    "SG": 1199,
+    "HK": 6499,
+    "JP": 142800,
+    "TH": 29900,
+    "MY": 3699,
+    "AU": 1349,
+    "VN": 23999000
+   }
+  },
+  {
+   "id": "ap5",
+   "cat": "airpods",
+   "model": "AirPods 5",
+   "config": "Standard case",
+   "src": "ap5",
+   "prices": {
+    "IN": 14900,
+    "US": 129,
+    "CA": 179,
+    "UK": 119,
+    "AE": 549,
+    "SG": 199,
+    "HK": 1099,
+    "JP": 23800,
+    "TH": 4790,
+    "MY": 599,
+    "AU": 219,
+    "VN": 3799000
+   }
+  },
+  {
+   "id": "ap5wcc",
+   "cat": "airpods",
+   "model": "AirPods 5",
+   "config": "With Wireless Charging Case",
+   "src": "ap5wcc",
+   "prices": {
+    "IN": 17900,
+    "US": 149,
+    "CA": 209,
+    "UK": 139,
+    "AE": 629,
+    "SG": 219,
+    "HK": 1249,
+    "JP": 27800,
+    "TH": 5490,
+    "MY": 699,
+    "AU": 249,
+    "VN": 4299000
+   }
+  },
+  {
+   "id": "pro3",
+   "cat": "airpods",
+   "model": "AirPods Pro 3",
+   "config": "Standard",
+   "src": "pro3",
+   "prices": {
+    "IN": 27900,
+    "US": 249,
+    "CA": 329,
+    "UK": 219,
+    "AE": 949,
+    "SG": 349,
+    "HK": 1849,
+    "JP": 42800,
+    "TH": 8490,
+    "MY": 999,
+    "AU": 429,
+    "VN": 6799000
+   }
+  },
+  {
+   "id": "max2",
+   "cat": "airpods",
+   "model": "AirPods Max 2",
+   "config": "Any colour",
+   "src": "max2",
+   "prices": {
+    "IN": 74900,
+    "US": 549,
+    "CA": 799,
+    "UK": 499,
+    "AE": 2099,
+    "SG": 749,
+    "HK": 4599,
+    "JP": 89800,
+    "TH": 18990,
+    "MY": 2299,
+    "AU": 999,
+    "VN": 14999000
+   }
+  },
+  {
+   "id": "tv4k",
+   "cat": "tv",
+   "model": "Apple TV 4K",
+   "config": "As listed on Apple Store",
+   "src": "tv",
+   "prices": {
+    "IN": 39900,
+    "US": 299,
+    "CA": 429,
+    "UK": 299,
+    "AE": 1199,
+    "SG": 399,
+    "HK": 2399,
+    "JP": 49800,
+    "TH": 10900,
+    "MY": 1349,
+    "AU": 449,
+    "VN": 8799000
+   }
+  }
+ ]
+}
